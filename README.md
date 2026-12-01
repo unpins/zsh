@@ -85,8 +85,5 @@ The [Releases](https://github.com/unpins/zsh/releases) page has standalone binar
   curated ncurses terminfo fallback, so `zle` and the `terminfo` module work
   on a host with no `/usr/share/terminfo`.
 
-- **Windows via Cosmopolitan.** mingw can't host zsh (no `fork`, job control, or
-  POSIX signals), so the Windows binary goes through cosmo. The same VFS core
-  serves the embedded function tree; `fork`, job-control, and the full
-  `compinit` (all 1723 completions) are verified on a real Windows install. See
-  `cosmo.nix`.
+- **Windows:** job control and the full `compinit` (all 1723 completions) work,
+  verified on a real Windows install.
