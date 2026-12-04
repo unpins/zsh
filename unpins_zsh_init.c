@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MIT */
 /* zsh startup glue for the unpin-vfs runtime.
  *
  * Called once from main() before zsh_main(). zsh's `functions/` and
