@@ -245,7 +245,9 @@
         # .exe holding a live ref to its own base (measured: refs 1 → 0).
         removeReferences = [ "zsh-static" "zsh-x86_64-unknown-cosmo" ];
       };
-      license = "MIT";
+      # zsh is MIT-style, but the zsh/db/gdbm module links GNU gdbm
+      # (GPL-3.0-or-later) on Linux and macOS, which governs the binary.
+      license = "GPL-3.0-or-later";
 
       # `-f` skips every rc file, so the old `echo` smoke ran without ever
       # touching $fpath — green with the VFS unbound. This CALLS an autoloaded
